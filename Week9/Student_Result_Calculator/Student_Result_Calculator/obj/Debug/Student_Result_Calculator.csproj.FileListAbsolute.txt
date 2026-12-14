@@ -1,0 +1,11 @@
+D:\c# folder\Student_Result_Calculator\Student_Result_Calculator\bin\Debug\Student_Result_Calculator.exe.config
+D:\c# folder\Student_Result_Calculator\Student_Result_Calculator\bin\Debug\Student_Result_Calculator.exe
+D:\c# folder\Student_Result_Calculator\Student_Result_Calculator\bin\Debug\Student_Result_Calculator.pdb
+D:\c# folder\Student_Result_Calculator\Student_Result_Calculator\obj\Debug\Student_Result_Calculator.csproj.AssemblyReference.cache
+D:\c# folder\Student_Result_Calculator\Student_Result_Calculator\obj\Debug\Student_Result_Calculator.Form1.resources
+D:\c# folder\Student_Result_Calculator\Student_Result_Calculator\obj\Debug\Student_Result_Calculator.Properties.Resources.resources
+D:\c# folder\Student_Result_Calculator\Student_Result_Calculator\obj\Debug\Student_Result_Calculator.csproj.GenerateResource.cache
+D:\c# folder\Student_Result_Calculator\Student_Result_Calculator\obj\Debug\Student_Result_Calculator.csproj.CoreCompileInputs.cache
+D:\c# folder\Student_Result_Calculator\Student_Result_Calculator\obj\Debug\Student_Result_Calculator.exe
+D:\c# folder\Student_Result_Calculator\Student_Result_Calculator\obj\Debug\Student_Result_Calculator.pdb
+D:\c# folder\Student_Result_Calculator\Student_Result_Calculator\obj\Debug\Student_Result_Calculator.exe.config
